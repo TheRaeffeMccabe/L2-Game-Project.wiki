@@ -1,2 +1,2 @@
-**Game Description**
+**Game Description:**
 This game...
