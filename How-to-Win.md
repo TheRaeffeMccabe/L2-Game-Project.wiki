@@ -1,1 +1,1 @@
-How to win?
+Winning the game will have to be by the player (Space Ship) shoot all incoming Threats until a certain score has been reached.
