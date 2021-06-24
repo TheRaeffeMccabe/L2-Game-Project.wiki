@@ -1,1 +1,1 @@
-This game will be very Similar to the old Retro game "Space Invaders" where the main character (A ship) would go from left to right shooting bullets at incoming threats preventing them to hit you or get past the bottom of the game canvas. The games name will be called Velocity.
+This game will be where the main character (A ship) would go from left to right Dodging incoming threats preventing them to hit you. The game's name will be called Velocity.
