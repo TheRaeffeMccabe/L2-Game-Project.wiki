@@ -1,1 +1,1 @@
-To lose the game the character will need to either be in contact with a enemy or a enemy reach beyond the bottom of the canvas ending the game.
+You will lose if your collide with a enemy
