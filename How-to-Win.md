@@ -1,1 +1,1 @@
-Winning the game will have to be by the player (Space Ship) shoot all incoming Threats until a certain score has been reached.
+To win the game would require you to dodge all incoming enemies until a specific score has been reached
