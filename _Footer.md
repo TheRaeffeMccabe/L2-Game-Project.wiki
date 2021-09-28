@@ -16,4 +16,13 @@ Life = max number of lifes |
 userName = allows for a player to insert username |
 deathscreen = death screen comes up when you die |
 
+## KeyPress Vars
+leftkeypress = left key press defaults to false until pressed |
+right key press = right key press defaults to false until pressed |
+LEFT_Key = left keyboard number assigned |
+RIGHT_KEY = right keyboard number assigned |
+
+## Background Vars
+backgroundWidth = Canvas width of background image |
+backgroundHeight = Canvas Height of background image |
 
