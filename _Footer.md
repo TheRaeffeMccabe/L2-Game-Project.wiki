@@ -1,6 +1,6 @@
 # Vars
 ## Player Vars
-Player = Displays player image (Space Ship)
+Player = Displays player image (Space Ship) |
 Player Xpos = X position on Canvas
 Player Ypos = Y position on Canvas
 Player XYSpeed = Players constant X and Y speed while moving
