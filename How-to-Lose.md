@@ -1,1 +1,2 @@
-You will lose if your collide with a enemy
+# To lose the game 
+- If lives have reached 0 or less the game will end
