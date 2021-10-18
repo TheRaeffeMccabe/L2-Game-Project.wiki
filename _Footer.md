@@ -45,7 +45,17 @@ This would draw the enemy images as they spawn
 This dictates how the enemys would move as they shift down the canvas in a variety of speeds
 ## keyPressed
 This is the event where the keys would be pressed
-
-
+## colorText
+Colours of the text
+## difficulty
+Dictates all different difficulties and what each one does
+## keyReleased
+Event where the key is released and what that would do
+## playerMove 
+Dictates the movement of the player
+## colorRect
+Fills the canvas
+## drawImage
+Draws all images like player and enemies as well as the background
 
  
