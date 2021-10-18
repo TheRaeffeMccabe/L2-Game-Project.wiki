@@ -27,7 +27,7 @@ backgroundWidth = Canvas width of background image |
 backgroundHeight = Canvas Height of background image |
 
 # Constants
-##Key Vars
+## Key Vars
 const LEFT_KEY = 37; |
 const RIGHT_KEY = 39; |
 const UP_KEY = 38; |
