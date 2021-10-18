@@ -1,1 +1,3 @@
-To win the game would require you to dodge all incoming enemies until a specific score has been reached
+# To win the game
+- Avoid all ships from colliding into you
+- Reach the total score 
