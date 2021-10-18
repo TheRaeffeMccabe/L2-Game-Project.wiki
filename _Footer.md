@@ -34,7 +34,7 @@ const UP_KEY = 38; |
 const DOWN_KEY = 40; | All these Constants assign the keyboard key number to a example (LEFT_KEY) |
 const ENEMY_SIZE = 40; Is the constant size the enemy will be |
 
-#Functions
+# Functions
 ## Mainloop
 This is the mainloop where the main content runs through
 ## makeEnemy
