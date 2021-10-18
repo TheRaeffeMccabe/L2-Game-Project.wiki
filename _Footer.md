@@ -26,3 +26,15 @@ RIGHT_KEY = right keyboard number assigned |
 backgroundWidth = Canvas width of background image |
 backgroundHeight = Canvas Height of background image |
 
+# Constants
+
+##Key Vars
+const LEFT_KEY = 37; |
+const RIGHT_KEY = 39; |
+const UP_KEY = 38; |
+const DOWN_KEY = 40; |
+All these Constants assign the keyboard key number to a example (LEFT_KEY) |
+const ENEMY_SIZE = 40; Is the constant size the enemy will be |
+
+
+ 
