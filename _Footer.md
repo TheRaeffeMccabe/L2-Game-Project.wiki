@@ -34,5 +34,18 @@ const UP_KEY = 38; |
 const DOWN_KEY = 40; | All these Constants assign the keyboard key number to a example (LEFT_KEY) |
 const ENEMY_SIZE = 40; Is the constant size the enemy will be |
 
+#Functions
+## Mainloop
+This is the mainloop where the main content runs through
+## makeEnemy
+This will spawn the the enemys at the top of the canvas in random positions
+## drawnEnemy
+This would draw the enemy images as they spawn
+## enemyMove
+This dictates how the enemys would move as they shift down the canvas in a variety of speeds
+## keyPressed
+This is the event where the keys would be pressed
+
+
 
  
