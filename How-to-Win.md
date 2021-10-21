@@ -1,3 +1,3 @@
 # To win the game
-- Avoid all ships from colliding into you
-- Reach the total score 
+- To win the game you will need to avoid each enemy from colliding with you.
+- Once 40 seconds has reached the win screen will activate and display.
