@@ -1,2 +1,3 @@
 # To lose the game 
-- If lives have reached 0 or less the game will end
+- If your player has collided with and enemy you will instantly lose the game.
+- After which the death screen will show and and you will be forced to restart.
